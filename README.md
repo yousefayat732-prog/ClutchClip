@@ -8,9 +8,9 @@
   Bis zu 120 FPS · Rund 75–80 MB RAM im Tray bei laufender Aufnahme* · Lokal gespeichert
 </p>
 <p align="center">
-  <a href="https://github.com/yousefayat732-prog/ClutchClip/releases/download/v3.0.7/Flick_3.0.7_x64-setup.exe"><strong>⬇ Windows-Download (x64)</strong></a>
+  <a href="https://github.com/yousefayat732-prog/ClutchClip/releases/download/v3.0.8/Flick_3.0.8_x64-setup.exe"><strong>⬇ Windows-Download (x64)</strong></a>
   · <a href="https://github.com/yousefayat732-prog/ClutchClip/releases/latest">Neuestes Release</a><br>
-  <a href="https://github.com/yousefayat732-prog/ClutchClip/releases/tag/v3.0.7">v3.0.7</a> · Windows · Signierte App-Updates
+  <a href="https://github.com/yousefayat732-prog/ClutchClip/releases/tag/v3.0.8">v3.0.8</a> · Windows · Signierte App-Updates
 </p>
 
 ## Deine Clips, ohne Umwege
