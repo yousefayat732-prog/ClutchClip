@@ -1,18 +1,37 @@
-<p align="center"><img src="docs/assets/flick-icon.png" width="64" alt="Flick" /></p>
+<p align="center">
+  <img src="docs/assets/flick-gallery.png" alt="Flick 3.0.7 – Clip-Bibliothek mit synthetischen Testclips" width="100%">
+</p>
 
-# Flick
+<h1 align="center">Flick</h1>
+<p align="center">
+  <strong>Dein bester Moment. Ein Tastendruck.</strong><br>
+  Bis zu 120 FPS · Rund 75–80 MB RAM im Tray bei laufender Aufnahme* · Lokal gespeichert
+</p>
+<p align="center">
+  <a href="https://github.com/yousefayat732-prog/ClutchClip/releases/download/v3.0.7/Flick_3.0.7_x64-setup.exe"><strong>⬇ Windows-Download (x64)</strong></a>
+  · <a href="https://github.com/yousefayat732-prog/ClutchClip/releases/latest">Neuestes Release</a><br>
+  <a href="https://github.com/yousefayat732-prog/ClutchClip/releases/tag/v3.0.7">v3.0.7</a> · Windows · Signierte App-Updates
+</p>
 
-**Clippen, ohne dein Spiel aus dem Fokus zu holen.**
+## Deine Clips, ohne Umwege
 
-- **~75–80 MB RAM im Tray mit laufender Aufnahme** auf einem getesteten PC (abhängig von Hardware und Profil).
-- **Bis zu 120 FPS** mit unterstütztem Hardware-Encoder.
-- **Clips lokal speichern, ansehen, schneiden und teilen.** Der fortlaufende Replay-Puffer speichert vergangene Momente per `F10`.
-- **Deine Medal-Clips mitnehmen.** Vorhandenen MP4-Clip-Ordner auswählen, Dateien lokal kopieren oder schreibgeschützt registrieren. Die Originale bleiben unverändert.
+- Bis zu fünf Minuten Replay-Puffer – speichere den Moment nachträglich.
+- Separate Tonquellen, integrierter Player und Editor.
+- Bestehende Medal-Clips per MP4-Ordner importieren, ohne die Originale zu löschen.
+- Kein Upload nötig: Deine Clips bleiben lokal.
 
-[**Windows x64 herunterladen – v3.0.7**](https://github.com/yousefayat732-prog/ClutchClip/releases/download/v3.0.7/Flick_3.0.7_x64-setup.exe) · [Neueste Version](https://github.com/yousefayat732-prog/ClutchClip/releases/latest)
+<img src="docs/assets/flick-player.png" alt="Flick Clip-Player mit synthetischer Testaufnahme" width="100%">
 
-Windows x64 · WebView2 · SSD empfohlen · signierter Updater
+## Schneiden und teilen
 
-Die RAM- und 120-FPS-Angaben sind hardwareabhängig, keine Garantie für jedes Spiel. Die native Galerie ist optional (Beta).
+<img src="docs/assets/flick-editor.png" alt="Flick Editor mit synthetischer Testaufnahme und Tonspuren" width="100%">
 
-[Versionshinweise](https://github.com/yousefayat732-prog/ClutchClip/releases) · [Prüfsummen](https://github.com/yousefayat732-prog/ClutchClip/releases/download/v3.0.7/SHA256SUMS.txt) · [Lizenzhinweise](https://github.com/yousefayat732-prog/ClutchClip/releases/download/v3.0.7/ClutchClip_Third_Party_Notices.txt) · [GPUI](https://github.com/yousefayat732-prog/ClutchClip/releases/download/v3.0.7/GPUI_THIRD_PARTY_NOTICES.txt)
+Screenshots: Originaloberfläche von Flick 3.0.7 mit synthetischen Demodaten.
+
+*RAM-Messwert:* auf einem getesteten PC bei aktiver Aufnahme im Tray, kein Garantiewert. Aufnahme bis 120 FPS abhängig von Hardware, Windows und Einstellungen.
+
+### Installation
+
+Windows x64, WebView2 und kompatible Hardware-Kodierung empfohlen; eine SSD ist für Replay sinnvoll. Installer herunterladen und ausführen. Bestehende Clips und Einstellungen bleiben beim regulären App-Update erhalten.
+
+Lizenzhinweise zu enthaltenen Drittkomponenten befinden sich im Installationspaket.
